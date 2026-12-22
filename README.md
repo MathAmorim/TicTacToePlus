@@ -10,4 +10,4 @@ Jogo da Velha interativo desenvolvido em HTML, CSS e JavaScript.
 
 ## Como executar
 
-Abra o arquivo index.html diretamente em qualquer navegador moderno.
+Abra o arquivo `index.html` diretamente em qualquer navegador moderno.
